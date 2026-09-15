@@ -2,9 +2,11 @@
 - Mike Leszcz explained process requirements and the need for co-chairs, presented the notewell, and described the need for proper notetaking. 
 - After confirming a quorum of active iGov WG members, Mike asked for WG consensus to formally approve Bjorn Helm as an additional co-chair, with John Bradley remaining listed but not active. 
 - Mike pointed out that an agenda must be circulated prior to WG meetings. After confirming there was not one, the group adopted a provisional standard agenda to review status of specifications and work in progress in the repository and then identify new business.
-- Tom announced the passing of Kelly Bergen and shared updates on the migration to GitHub, including a pull request to convert the specification from XML to Markdown and another to update the README for Implementer’s Draft 2. 
-- The group discussed open issues, the need to review and reconcile issues and PRs from the BitBucket repository, and the plan to continue iterating the specification toward a next Implementer’s Draft rather than finalizing it yet. 
-- Tom and Bjorn also discussed the need to review and update the use cases document in light of recent feedback, new government requirements, and related work in FAPI and other groups, as well as the question of whether to address public clients and the need to update the OpenID Connect spec. 
+- Tom announced the passing of Kelley Bergen and noted Kelley's significant contributions to the identity community and friendship. 
+- Tom shared updates on the migration to GitHub, including a pull request to convert the specification from XML to Markdown and another to update the README for Implementer’s Draft 2. 
+- The group discussed open issues and the need to review and reconcile issues and PRs from the BitBucket repository.
+- Tom requested and got confirmation of prior consensus that the WG would continue iterating the iGov OAuth 2.0 profile specification in draft 10 toward a next Implementer’s Draft rather than finalizing on ID#2. 
+- Tom and Bjorn also discussed the need to review and update the use cases document in light of feedback during voting on ID#1, new government requirements, and related work in FAPI, IPSIE, and other groups, as well as the question of whether to address public clients and the need to update the OpenID Connect spec. 
 - In order to update the use cases, Tom proposed that a means of polling stakeholders from the national authorities should be considered--either direct outreach or by referencing national documents and proxy.
 - The conversation ended with Bjorn agreeing to create meeting notes and a wiki page based on the recording.
 - Bjorn adjourned the meeting at 11:39ET/8:39PT.
