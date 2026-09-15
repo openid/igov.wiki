@@ -1,4 +1,4 @@
-- Mike Leszcz opened the meeting at 11ET/8PT in the absence of duly appointed co-chair with the intent as OpenID staff to bring the WG into compliance with OpenID Foundation WG requirements.
+- Mike Leszcz called the WG to order at 11ET/8PT in the absence of duly appointed co-chair with the intent as OpenID staff to bring the WG into compliance with OpenID Foundation WG requirements.
 - Mike Leszcz explained process requirements and the need for co-chairs, presented the notewell, and described the need for proper notetaking. 
 - After confirming a quorum of active iGov WG members, Mike asked for WG consensus to formally approve Bjorn Helm as an additional co-chair, with John Bradley remaining listed but not active. 
 - Mike pointed out that an agenda must be circulated prior to WG meetings. After confirming there was not one, the group adopted a provisional standard agenda to review status of specifications and work in progress in the repository and then identify new business.
