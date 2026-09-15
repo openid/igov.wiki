@@ -4,7 +4,10 @@
 - Mike pointed out that an agenda must be circulated prior to WG meetings. After confirming there was not one, the group adopted a provisional standard agenda to review status of specifications and work in progress in the repository and then identify new business.
 - Tom announced the passing of Kelly Bergen and shared updates on the migration to GitHub, including a pull request to convert the specification from XML to Markdown and another to update the README for Implementer’s Draft 2. 
 - The group discussed open issues, the need to review and reconcile issues and PRs from the BitBucket repository, and the plan to continue iterating the specification toward a next Implementer’s Draft rather than finalizing it yet. 
-- Tom and Bjorn also discussed the need to review and update the use cases document in light of recent feedback, new government requirements, and related work in FAPI and other groups, as well as the question of whether to address public clients and the need to update the OpenID Connect spec. The conversation ended with Bjorn agreeing to create meeting notes and a wiki page based on the recording.
+- Tom and Bjorn also discussed the need to review and update the use cases document in light of recent feedback, new government requirements, and related work in FAPI and other groups, as well as the question of whether to address public clients and the need to update the OpenID Connect spec. 
+- In order to update the use cases, Tom proposed that a means of polling stakeholders from the national authorities should be considered--either direct outreach or by referencing national documents and proxy.
+- The conversation ended with Bjorn agreeing to create meeting notes and a wiki page based on the recording.
+- Bjorn adjourned the meeting at 11:39ET/8:39PT.
 
 Action items
 1. Bjorn: Act as co-chair for the iGov working group, publish agendas, ensure meeting notes are taken and published to the mail list.
