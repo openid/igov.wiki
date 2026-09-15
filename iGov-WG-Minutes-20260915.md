@@ -2,7 +2,7 @@
 - Mike Leszcz explained process requirements and the need for co-chairs, presented the notewell, and described the need for proper notetaking. 
 - After confirming a quorum of active iGov WG members, Mike asked for WG consensus to formally approve Bjorn Helm as an additional co-chair, with John Bradley remaining listed but not active. 
 - Mike pointed out that an agenda must be circulated prior to WG meetings. After confirming there was not one, the group adopted a provisional standard agenda to review status of specifications and work in progress in the repository and then identify new business.
-- Tom announced the passing of Kelley Bergen and noted Kelley's significant contributions to the identity community and friendship. 
+- Tom announced the passing of Kelley Bergin and noted Kelley's significant contributions to the identity community and friendship. 
 - Tom shared updates on the migration to GitHub, including a pull request to convert the specification from XML to Markdown and another to update the README for Implementer’s Draft 2. 
 - The group discussed open issues and the need to review and reconcile issues and PRs from the BitBucket repository.
 - Tom requested and got confirmation of prior consensus that the WG would continue iterating the iGov OAuth 2.0 profile specification in draft 10 toward a next Implementer’s Draft rather than finalizing on ID#2. 
