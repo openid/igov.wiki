@@ -1,4 +1,5 @@
-Attendees
+|Attendee|Organization|
+|:----|:----|
 |Bjorn Helm|Yubico|
 |Mike Leszcz|OpenID Foundation|
 |Joseph Heenan|OpenID Foundation and Authlete|
