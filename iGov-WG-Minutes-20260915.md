@@ -3,8 +3,8 @@
 |Bjorn Helm|Yubico|
 |Mike Leszcz|OpenID Foundation|
 |Joseph Heenan|OpenID Foundation and Authlete|
-|Stas Mirnov|NL|
-|Ashmita Chakraborty||
+|Stas Mirnov|Logius|
+|Ashmita Chakraborty|Independent|
 |Tom Clancy|MITRE|
 
 - Mike Leszcz called the WG to order at 11ET/8PT in the absence of duly appointed co-chair with the intent as OpenID staff to bring the WG into compliance with OpenID Foundation WG requirements.
