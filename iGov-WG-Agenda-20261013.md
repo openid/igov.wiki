@@ -3,6 +3,8 @@
 1.  Roll Call (Chair)
 1.  Adoption of Agenda
 1.  Events
+    1. OpenID Workshop 11/2/2026
+    1. Next WG meeting 11/10/2026
 1.  External Orgs and Liaisons
 1.  PRs (Tom)
 1.  Issues (Tom)
