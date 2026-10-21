@@ -30,5 +30,5 @@ Action Items
 8. Tom: Update the PR to change the "may" to "must" regarding protecting dynamic registration endpoints and remove the associated comment.
 9. Tom: Resolve the reference issue regarding the original OIDC specification and the bearer token usage reference.
 10. Stas: Add a comment to the existing issue about updating the OpenID Connect profile to capture input from the Dutch group.
-11. Stas: Create a new issue regarding the deprecation of extended key usage for public certificates effective February 10th next year.
+11. Stas: Create a new issue regarding the deprecation of extended key usage for public certificates effective February 10th next year. [provided link](https://www.sectigo.com/resource-library/deprecation-of-client-authentication-eku-from-sectigo-ssl-tls-certificates)
 12. Bjorn: Create a new issue for PQC migration and look at other working groups to see how they are capturing this requirement.
