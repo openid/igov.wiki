@@ -2,7 +2,7 @@
 1.  Notewell (Chair)
 1.  Attendees
 |-|-|
-|Bjorn Helm (chair)|Yubico|
+|Bjorn Hjelm (chair)|Yubico|
 |Stas Mironov|Logius|
 |Tom Clancy|MITRE|
 |-|-|
