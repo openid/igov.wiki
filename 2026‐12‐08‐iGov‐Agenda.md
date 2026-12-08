@@ -17,7 +17,7 @@
 6. Related Profiles and Use Cases
    - Dutch public-sector use-case update: planned adoption, implementation experience, and contributions to the conference presentation (Stas).
    - Contacts and contributions from other national profiles.
-        - IPSIE cryptographic-agility effort
+        - [IPSIE cryptographic-agility effort](https://lists.openid.net/pipermail/openid-specs-ipsie/Week-of-Mon-20261130/000206.html)
    - Agentic AI: proposed use-case scope and status of the tracking issue discussed at previous meetings (Tom).
 
 7. External Organizations and Liaisons
