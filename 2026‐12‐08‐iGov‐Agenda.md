@@ -5,7 +5,7 @@
 1. Call to order (Chair)
 
 2. Note Well (Chair)
-
+   - [Code of Conduct](https://openid.net/wp-content/uploads/2025/06/OIDF_Groups-Activities-Events-Code-of-Conduct-Policy_Final_2025-06-12.pdf), [Antitrust Policy](https://www.openid.net/antitrust), and [IPR Agreement](https://openid.net/wg/connect/) reminders
 3. Roll Call (Chair)
 
 4. Adoption of Agenda (Chair)
