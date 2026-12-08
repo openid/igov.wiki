@@ -1,6 +1,6 @@
 # iGov Working Group Agenda - December 8, 2026
 
-**Status:** Draft agenda
+**Status:** Approved Agenda
 
 1. Call to order (Chair)
 
